@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>People Trust</title>
+  <style>
+    body { 
+      font-family: Helvetica, sans-serif; 
+      text-align: center; 
+      margin: 60px; 
+    }
+    h2 { color: #002147; }
+    input { 
+      margin: 10px; 
+      padding: 12px; 
+      width: 200px; 
+      border: 1px solid #ccc; 
+      border-radius: 5px; 
+      font-size: 16px; 
+    }
+    button { 
+      background-color: #00aa00; 
+      color: white; 
+      border: none; 
+      padding: 10px 20px; 
+      font-size: 18px; 
+      border-radius: 5px; 
+      cursor: pointer; 
+    }
+    button:hover { background-color: #009900; }
+  </style>
+</head>
+<body>
+  <h2>People Trust</h2>
+  <p>Enter your email:</p>
+  <input placeholder="you@peopletrust.com" type="email">
+  <p>Create your passcode:</p>
+  <input type="password">
+  <br><br>
+  <button>Sign me up</button>
+
+  <script>
+    document.querySelector('button').onclick = () => {
+      let email = document.querySelector('input[type=email]').value;
+      let pass = document.querySelector('input[type=password]').value;
+      if (email && pass) {
+        alert('Account created. We got you.');
+      } else {
+        alert('Hey, fill both fields.');
+      }
+    }
+  </script>
+</body>
+</html>
